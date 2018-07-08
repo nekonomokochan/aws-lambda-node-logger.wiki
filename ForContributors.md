@@ -45,3 +45,13 @@ https://api.slack.com/apps
 - Copy `OAuth Access Token`
 
 ![step5-2](https://user-images.githubusercontent.com/11032365/42421061-34588fb2-830a-11e8-82cf-cfaaf899f38f.png)
+
+## Step6
+
+Set environment variable.
+
+```
+echo export AWS_LAMBDA_NODE_LOGGER_SLACK_TOKEN=YOUR_TOKEN >> ~/.bash_profile
+echo export AWS_LAMBDA_NODE_LOGGER_SLACK_CHANNEL=YOUR_CHANNEL >> ~/.bash_profile
+source ~/.bash_profile
+```
